@@ -1,0 +1,24 @@
+{
+  "name": "hyperlinks-seo-mcp-server",
+  "version": "2.0.0",
+  "description": "Production, multi-tenant MCP server (HTTP + stdio) that lets Claude/Codex manage WordPress blog posts across thousands of HYPERLINKS SEO-connected websites, using Firebase Firestore as the source of truth for site tokens.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:stdio": "node stdio-server.js",
+    "verify:firebase": "node verify-firebase.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "firebase-admin": "^13.0.0",
+    "helmet": "^7.1.0",
+    "zod": "^3.23.8"
+  }
+}
